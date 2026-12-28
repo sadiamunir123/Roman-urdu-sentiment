@@ -1,0 +1,13 @@
+# Large trained model (kept locally, not uploaded to GitHub)
+roman_urdu_multi_distilbert/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+multi_distilbert
+distilbert/distilbert-base-multilingual-cased
+folder: roman_urdu_multi_distilbert
+val macro-F1: 0.5643
+test macro-F1: 0.5752
