@@ -1,0 +1,13 @@
+# Use this INSTEAD of requirements.txt only if you deploy the transformer (set the MODEL_ID secret).
+# On Streamlit Community Cloud the file must be called requirements.txt, so rename it before you push:
+#   (PowerShell)  Copy-Item requirements-transformer.txt requirements.txt -Force
+streamlit>=1.35
+transformers>=4.40
+torch
+sentencepiece
+protobuf
+
+# Optional: much smaller and faster install of PyTorch (CPU only).
+# If the build is very slow or runs out of space, uncomment the next line.
+# If the build fails because of it, remove it again.
+# --extra-index-url https://download.pytorch.org/whl/cpu
