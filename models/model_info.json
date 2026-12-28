@@ -8,7 +8,10 @@
   "trained_on_messages": 28000,
   "validation_macro_f1": 0.7584,
   "validation_accuracy": 0.7618,
-  "test_macro_f1": null,
-  "test_interval": null,
+  "test_macro_f1": 0.7516,
+  "test_interval": [
+    0.7398,
+    0.7619
+  ],
   "scikit_learn_version": "1.10.0"
 }
