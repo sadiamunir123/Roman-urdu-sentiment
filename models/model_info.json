@@ -1,0 +1,14 @@
+{
+  "model": "TF-IDF (words 1-2 grams + characters 2-5 grams) + Logistic Regression, class-weighted",
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "trained_on_messages": 28000,
+  "validation_macro_f1": 0.7584,
+  "validation_accuracy": 0.7618,
+  "test_macro_f1": null,
+  "test_interval": null,
+  "scikit_learn_version": "1.10.0"
+}

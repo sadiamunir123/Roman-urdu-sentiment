@@ -1,0 +1,25 @@
+# secrets: never commit tokens
+.env
+*.token
+
+# model files and archives (the model lives on the Hugging Face Hub)
+roman_urdu_*/
+*.zip
+*.model
+*.safetensors
+*.bin
+
+# data and predictions (public dataset text; do not redistribute, contains offensive language)
+capstone_splits.csv
+day11_test_predictions.csv
+*.tsv
+
+# python / notebook noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+.streamlit/secrets.toml
