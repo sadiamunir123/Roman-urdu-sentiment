@@ -1,9 +1,5 @@
-# Light install for the classical model (no PyTorch): used by Streamlit Community Cloud.
-# Choose the same Python version in the app's Advanced settings as the one used locally (3.12).
-#
-# IMPORTANT: scikit-learn must be the same version that trained the model.
-# train_baseline.py prints the exact line at the end. Replace the next line with it, for example:
-#   scikit-learn==1.7.2
-scikit-learn
+streamlit==1.69.0
+scikit-learn==1.10.0
 joblib
-streamlit>=1.35
+numpy
+scipy
